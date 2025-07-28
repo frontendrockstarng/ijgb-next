@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Your Brand",
-  description: "Welcome to our platform",
+  title: "IJGB",
+  description: "Enjoy Naija Services Anytime",
   viewport: "width=device-width, initial-scale=1",
   themeColor: "#12692F", // Primary brand color
 };
