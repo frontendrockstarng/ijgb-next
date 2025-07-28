@@ -1,7 +1,7 @@
 'use client';
 
 import { usePathname, useRouter } from 'next/navigation';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import * as Select from '@radix-ui/react-select';
 import { ChevronDownIcon, CheckIcon, DownloadIcon, MobileIcon } from '@radix-ui/react-icons';
@@ -24,6 +24,11 @@ export default function Navbar() {
   const router = useRouter();
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
   
   // Check if current path is for partners
   const isPartnerPage = pathname?.startsWith('/partner');
@@ -94,14 +99,16 @@ export default function Navbar() {
                   </Select.Icon>
                 </Select.Trigger>
 
-                <Select.Portal container={document.getElementById('dropdown-portal')}>
+                {isMounted && (
+                  <Select.Portal container={document.getElementById('dropdown-portal')}>
                   <Select.Content className="z-[60] overflow-hidden bg-white rounded-md shadow-lg border border-gray-100">
                     <Select.Viewport className="p-1">
                       <SelectItem value="customer">Customer</SelectItem>
                       <SelectItem value="partner">Partner</SelectItem>
                     </Select.Viewport>
                   </Select.Content>
-                </Select.Portal>
+                  </Select.Portal>
+                )}
               </Select.Root>
             </div>
           </div>
