@@ -1,0 +1,32 @@
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import Navbar from "@/components/common/Navbar";
+
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
+
+export const metadata: Metadata = {
+  title: "Your Brand",
+  description: "Your brand description",};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className="h-full bg-gray-50">
+      <body className={`${inter.variable} font-sans h-full`}>
+        <div className="min-h-full flex flex-col">
+          <Navbar />
+          <main className="flex-1">
+            {children}
+          </main>
+        </div>
+      </body>
+    </html>
+  );
+}
