@@ -43,18 +43,16 @@ export default function Navbar() {
       {/* Add a portal container for the dropdown to ensure proper z-index stacking */}
       <div id="dropdown-portal" />
       <div className="flex md:justify-around max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 justify-between items-center md:w-full">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-10 sm:h-16">
           {/* Left section: Logo, menu items, and button */}
-          <div className="flex items-center space-x-8 bg-white pr-2 pl-6 py-2 rounded-full shadow-md">
+          <div className="flex items-center justify-center space-x-4 sm:space-x-8 bg-white pr-1 sm:pr-2 pl-2 sm:pl-6 py-4 sm:py-4 rounded-full shadow-md">
             {/* Logo */}
             <div className="flex-shrink-0">
               <Link href="/">
                 <img 
                   src="/assets/logo.svg" 
                   alt="Logo" 
-                  className="h-8 w-auto"
-                  width={120}
-                  height={32}
+                  className="h-4 sm:h-8 w-auto"
                 />
               </Link>
             </div>

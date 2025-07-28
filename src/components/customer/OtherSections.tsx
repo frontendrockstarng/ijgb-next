@@ -102,7 +102,7 @@ const OtherSections = (): React.JSX.Element => {
 
       {/* Testimonials Section */}
       <div className="testimonialsSection w-full mt-10 px-4 sm:px-6 lg:px-60 py-10 md:py-20 lg:py-16 bg-gray-50">
-        <h2 className="block text-3xl/8 font-extrabold tracking-tight text-text-DEFAULT sm:text-4xl/8 md:text-5xl leading-[2] md:leading-[1.3]"><span>Listen to our customers.</span> <br /> <span>They know best.</span></h2>
+        <h2 className="block text-3xl/8 font-extrabold tracking-tight text-text-DEFAULT sm:text-4xl/8 md:text-5xl leading-[1] md:leading-[1.3]"><span>Listen to our customers.</span> <br /> <span>They know best.</span></h2>
         <div className="testimonialVideosContainer mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* Testimonial 1 */}
     <TestimonialVideoCard
