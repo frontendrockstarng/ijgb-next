@@ -87,7 +87,7 @@ const OtherSectionsPtn = () => {
 
            {/* Services Carousels */}
            <div className="w-full  py-16 bg-gray-50">
-            <div className="text-center mb-8">
+            <div className="text-center mb-8 px-12">
                <h2 className="text-3xl font-extrabold text-text-DEFAULT sm:text-4xl">
                One platform, Multiple services
                </h2>
@@ -113,7 +113,7 @@ const OtherSectionsPtn = () => {
            <div className="w-full flex flex-col items-center justify-center finalCtaSection md:h-[80vh] h-[60vh] bg-[linear-gradient(96deg,#9FB213_1.76%,#529C23_30.46%,#ACB510_130.81%)]">
             <div className="textDiv">
                 <h2 className="w-full text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl text-center">Let’s make it happen</h2>
-                <p className="mt-2 text-lg text-white md:text-lg mt-4">Partner with IJGB for free and start growing your business today.</p>
+                <p className="mx-12 text-center mt-2 text-lg text-white md:text-lg mt-4">Partner with IJGB for free and start growing your business today.</p>
             </div>
             <div className="buttonDiv">
             <Link
