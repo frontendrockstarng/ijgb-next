@@ -7,7 +7,14 @@ import * as Select from '@radix-ui/react-select';
 import { ChevronDownIcon, CheckIcon, DownloadIcon, MobileIcon } from '@radix-ui/react-icons';
 
 // Custom Select Item component
-const SelectItem = ({ children, value, ...props }: { children: React.ReactNode, value: string }) => (
+const SelectItem = ({
+  children,
+  value,
+  ...props
+}: {
+  children: React.ReactNode;
+  value: string;
+}) => (
   <Select.Item
     className="relative flex items-center px-4 py-2 text-sm text-gray-700 rounded-md hover:bg-gray-100 focus:bg-primary-50 focus:outline-none cursor-pointer z-[60]"
     value={value}
@@ -29,7 +36,7 @@ export default function Navbar() {
   useEffect(() => {
     setIsMounted(true);
   }, []);
-  
+
   // Check if current path is for partners
   const isPartnerPage = pathname?.startsWith('/partner');
 
@@ -49,23 +56,28 @@ export default function Navbar() {
             {/* Logo */}
             <div className="flex-shrink-0">
               <Link href="/">
-                <img 
-                  src="/assets/logo.svg" 
-                  alt="Logo" 
-                  className="h-4 sm:h-8 w-auto"
-                />
+                <img src="/assets/logo.svg" alt="Logo" className="h-4 sm:h-8 w-auto" />
               </Link>
             </div>
 
             {/* Navigation Links */}
             <div className="hidden sm:flex items-center space-x-6">
-              <Link href="#features" className="text-text-muted hover:text-text-DEFAULT px-3 py-2 rounded-md text-sm font-medium transition-colors">
+              <Link
+                href="#features"
+                className="text-text-muted hover:text-text-DEFAULT px-3 py-2 rounded-md text-sm font-medium transition-colors"
+              >
                 About
               </Link>
-              <Link href="#pricing" className="text-text-muted hover:text-text-DEFAULT px-3 py-2 rounded-md text-sm font-medium transition-colors">
+              <Link
+                href="#pricing"
+                className="text-text-muted hover:text-text-DEFAULT px-3 py-2 rounded-md text-sm font-medium transition-colors"
+              >
                 FAQs
               </Link>
-              <Link href="#contact" className="text-text-muted hover:text-text-DEFAULT px-3 py-2 rounded-md text-sm font-medium transition-colors">
+              <Link
+                href="#contact"
+                className="text-text-muted hover:text-text-DEFAULT px-3 py-2 rounded-md text-sm font-medium transition-colors"
+              >
                 Company
               </Link>
               <Link
@@ -83,11 +95,11 @@ export default function Navbar() {
           {/* Right section: Selector switch */}
           <div className="flex items-center">
             <div className="ml-4">
-              <Select.Root 
+              <Select.Root
                 value={pathname?.split('/')[1] || 'customer'}
-                onValueChange={(value) => router.push(`/${value}`)}
+                onValueChange={value => router.push(`/${value}`)}
               >
-                <Select.Trigger 
+                <Select.Trigger
                   className="inline-flex items-center justify-center rounded-full pl-4 pr-8 py-4 text-sm font-medium text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-colors cursor-pointer shadow-md"
                   aria-label="Select view type"
                 >
@@ -99,12 +111,12 @@ export default function Navbar() {
 
                 {isMounted && (
                   <Select.Portal container={document.getElementById('dropdown-portal')}>
-                  <Select.Content className="z-[60] overflow-hidden bg-white rounded-md shadow-lg border border-gray-100">
-                    <Select.Viewport className="p-1">
-                      <SelectItem value="customer">Customer</SelectItem>
-                      <SelectItem value="partner">Partner</SelectItem>
-                    </Select.Viewport>
-                  </Select.Content>
+                    <Select.Content className="z-[60] overflow-hidden bg-white rounded-md shadow-lg border border-gray-100">
+                      <Select.Viewport className="p-1">
+                        <SelectItem value="customer">Customer</SelectItem>
+                        <SelectItem value="partner">Partner</SelectItem>
+                      </Select.Viewport>
+                    </Select.Content>
                   </Select.Portal>
                 )}
               </Select.Root>
@@ -156,15 +168,26 @@ export default function Navbar() {
       </div>
 
       {/* Mobile menu */}
-      <div className={`${isOpen ? 'block' : 'hidden'} sm:hidden bg-white border-t border-gray-200 w-full gap-4`}>
+      <div
+        className={`${isOpen ? 'block' : 'hidden'} sm:hidden bg-white border-t border-gray-200 w-full gap-4`}
+      >
         <div className="pt-2 pb-3 space-y-1 px-4">
-          <Link href="#features" className="block px-3 py-2 text-base font-medium text-text-muted hover:bg-accent rounded-md transition-colors">
+          <Link
+            href="#features"
+            className="block px-3 py-2 text-base font-medium text-text-muted hover:bg-accent rounded-md transition-colors"
+          >
             Features
           </Link>
-          <Link href="#pricing" className="block px-3 py-2 text-base font-medium text-text-muted hover:bg-accent rounded-md transition-colors">
+          <Link
+            href="#pricing"
+            className="block px-3 py-2 text-base font-medium text-text-muted hover:bg-accent rounded-md transition-colors"
+          >
             Pricing
           </Link>
-          <Link href="#contact" className="block px-3 py-2 text-base font-medium text-text-muted hover:bg-accent rounded-md transition-colors">
+          <Link
+            href="#contact"
+            className="block px-3 py-2 text-base font-medium text-text-muted hover:bg-accent rounded-md transition-colors"
+          >
             Contact
           </Link>
           {/* <select

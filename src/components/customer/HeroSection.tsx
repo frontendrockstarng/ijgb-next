@@ -16,7 +16,8 @@ export default function HeroSection(): React.JSX.Element {
               </span>
             </h1>
             <p className="mt-7 max-w-2xl mx-auto text-md text-text-muted md:text-md">
-              Say goodbye to multiple memberships. IJGB-App gives you flexible access to top gyms, spas, salons, and event venues using one subscription and a smart credit system.
+              Say goodbye to multiple memberships. IJGB-App gives you flexible access to top gyms,
+              spas, salons, and event venues using one subscription and a smart credit system.
             </p>
             <div className="mt-10 w-full sm:w-1/2 flex flex-col sm:flex-row justify-center items-center gap-4">
               <Link
@@ -36,10 +37,10 @@ export default function HeroSection(): React.JSX.Element {
       {/* Hero Image Section */}
       <div className="w-full mt-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <img 
-            src="../assets/heroImg.png" 
-            alt="IJGB Hero Image" 
-            className="w-full max-w-7xl mx-auto" 
+          <img
+            src="../assets/heroImg.png"
+            alt="IJGB Hero Image"
+            className="w-full max-w-7xl mx-auto"
           />
         </div>
       </div>
