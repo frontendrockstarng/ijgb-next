@@ -1,0 +1,57 @@
+@font-face {
+  font-family: 'Blogh';
+  src: url('../../public/assets/Blogh.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #1a1a1a;
+    --primary: #12692F;
+    --primary-foreground: #ffffff;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFCF0;
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+
+  h1,h2{
+    font-family: 'Blogh', sans-serif;
+    letter-spacing: 0em!important;
+  }
+
+  p{
+    font-family: 'Manrope', sans-serif;
+  }
+
+  a {
+    transition: color 0.2s;
+  }
+
+  button, [type='button'], [type='reset'], [type='submit'] {
+    outline: none;
+  }
+}
