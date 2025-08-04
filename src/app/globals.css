@@ -5,29 +5,25 @@
   font-style: normal;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?familyInter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&familyManrope:wght@200..800&displayswap');
 
-<<<<<<< HEAD
-=======
 
->>>>>>> master
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-<<<<<<< HEAD
-=======
+ 
 
->>>>>>> master
 @layer base {
   :root {
     --background: #ffffff;
     --foreground: #1a1a1a;
-<<<<<<< HEAD
+ 
     --primary: #12692f;
-=======
+
     --primary: #12692F;
->>>>>>> master
+ 
     --primary-foreground: #ffffff;
   }
 
@@ -36,7 +32,7 @@
   }
 
   body {
-<<<<<<< HEAD
+ 
     background-color: #fffcf0;
     color: var(--foreground);
     -webkit-font-smoothing: antialiased;
@@ -52,7 +48,7 @@
   h4,
   h5,
   h6 {
-=======
+
     background-color: #FFFCF0;
     color: var(--foreground);
     -webkit-font-smoothing: antialiased;
@@ -61,42 +57,37 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
->>>>>>> master
+ 
     font-weight: 700;
     letter-spacing: -0.025em;
   }
 
-<<<<<<< HEAD
+ 
   h1,
   h2 {
     font-family: 'Blogh', sans-serif;
     letter-spacing: 0em !important;
   }
 
-  p {
-=======
   h1,h2{
     font-family: 'Blogh', sans-serif;
     letter-spacing: 0em!important;
   }
 
   p{
->>>>>>> master
+ 
     font-family: 'Manrope', sans-serif;
   }
 
   a {
     transition: color 0.2s;
-  }
+  } 
 
-<<<<<<< HEAD
+ 
   button,
-  [type='button'],
-  [type='reset'],
-  [type='submit'] {
-=======
-  button, [type='button'], [type='reset'], [type='submit'] {
->>>>>>> master
+  [type="button"],
+  [type="reset"],
+  [type="submit"] {
     outline: none;
   }
 }
