@@ -6,6 +6,10 @@ export default function CustomerHome(): React.JSX.Element {
     <div>
       <HeroSection />
       <OtherSections />
+<<<<<<< HEAD
+=======
+      {/* Add more customer-specific sections here */}
+>>>>>>> master
     </div>
   );
 }
