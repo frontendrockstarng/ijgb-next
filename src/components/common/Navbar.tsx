@@ -3,39 +3,14 @@
 import { usePathname, useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import * as Select from '@radix-ui/react-select';
-import { ChevronDownIcon, CheckIcon, DownloadIcon, MobileIcon } from '@radix-ui/react-icons';
+import { DownloadIcon, MobileIcon } from '@radix-ui/react-icons';
 
-// Custom Select Item component
-const SelectItem = ({
-  children,
-  value,
-  ...props
-}: {
-  children: React.ReactNode;
-  value: string;
-}) => (
-  <Select.Item
-    className="relative flex items-center px-4 py-2 text-sm text-gray-700 rounded-md hover:bg-gray-100 focus:bg-primary-50 focus:outline-none cursor-pointer z-[60]"
-    value={value}
-    {...props}
-  >
-    <Select.ItemText>{children}</Select.ItemText>
-    <Select.ItemIndicator className="absolute left-2 inline-flex items-center">
-      <CheckIcon className="w-4 h-4 text-primary" />
-    </Select.ItemIndicator>
-  </Select.Item>
-);
 
 export default function Navbar() {
   const router = useRouter();
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
-  const [isMounted, setIsMounted] = useState(false);
 
-  useEffect(() => {
-    setIsMounted(true);
-  }, []);
 
   // Check if current path is for partners
   const isPartnerPage = pathname?.startsWith('/partner');
@@ -47,12 +22,11 @@ export default function Navbar() {
 
   return (
     <nav className="flex flex-col items-center fixed top-0 left-0 right-0 bg-transparent z-50 mt-4">
-      {/* Add a portal container for the dropdown to ensure proper z-index stacking */}
-      <div id="dropdown-portal" />
+
       <div className="flex md:justify-around max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 justify-between items-center md:w-full">
         <div className="flex justify-between items-center h-10 sm:h-16">
           {/* Left section: Logo, menu items, and button */}
-          <div className="flex items-center justify-center space-x-4 sm:space-x-8 bg-white pr-1 sm:pr-2 pl-2 sm:pl-6 py-4 sm:py-4 rounded-full shadow-md">
+          <div className="flex items-center justify-center space-x-4 sm:space-x-8 bg-white pr-1 sm:pr-2 pl-2 sm:pl-6 py-4 sm:py-2 rounded-full shadow-md">
             {/* Logo */}
             <div className="flex-shrink-0">
               <Link href="/">
@@ -95,31 +69,28 @@ export default function Navbar() {
           {/* Right section: Selector switch */}
           <div className="flex items-center">
             <div className="ml-4">
-              <Select.Root
-                value={pathname?.split('/')[1] || 'customer'}
-                onValueChange={value => router.push(`/${value}`)}
-              >
-                <Select.Trigger
-                  className="inline-flex items-center justify-center rounded-full pl-4 pr-8 py-4 text-sm font-medium text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-colors cursor-pointer shadow-md"
-                  aria-label="Select view type"
+              <div className="flex items-center rounded-full bg-white px-2 py-4 sm:py-2 h-full shadow-md">
+                <Link
+                  href="/customer"
+                  className={`px-6 py-2 text-sm font-medium rounded-full transition-colors ${
+                    !isPartnerPage
+                      ? 'bg-[#E7F0EA] text-primary '
+                      : 'text-gray-500 hover:text-gray-700'
+                  }`}
                 >
-                  <Select.Value />
-                  <Select.Icon className="ml-2">
-                    <ChevronDownIcon className="w-4 h-4 text-gray-500" />
-                  </Select.Icon>
-                </Select.Trigger>
-
-                {isMounted && (
-                  <Select.Portal container={document.getElementById('dropdown-portal')}>
-                    <Select.Content className="z-[60] overflow-hidden bg-white rounded-md shadow-lg border border-gray-100">
-                      <Select.Viewport className="p-1">
-                        <SelectItem value="customer">Customer</SelectItem>
-                        <SelectItem value="partner">Partner</SelectItem>
-                      </Select.Viewport>
-                    </Select.Content>
-                  </Select.Portal>
-                )}
-              </Select.Root>
+                  Customer
+                </Link>
+                <Link
+                  href="/partner"
+                  className={`px-6 py-2 text-sm font-medium rounded-full transition-colors ${
+                    isPartnerPage
+                      ? 'bg-[#E7F0EA] text-primary '
+                      : 'text-gray-500 hover:text-gray-700'
+                  }`}
+                >
+                  Partner
+                </Link>
+              </div>
             </div>
           </div>
 
