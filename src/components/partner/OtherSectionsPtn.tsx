@@ -96,7 +96,7 @@ const OtherSectionsPtn = () => {
             <AutoScrollingCarousels />
            <div className="ctaServiceBtn w-full flex items-center justify-center mt-8">
             <Link
-                href="#get-started"
+                href="https://admin-b7ro.onrender.com/auth/signup"
                 className="flex items-center gap-2 px-5 py-3 border border-transparent text-base font-medium rounded-full text-white bg-primary hover:bg-primary-dark transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary md:py-4 md:text-md md:px-5"
               >
                   Create an account
@@ -117,7 +117,7 @@ const OtherSectionsPtn = () => {
             </div>
             <div className="buttonDiv">
             <Link
-                href="#get-started"
+                href="https://admin-b7ro.onrender.com/auth/signup"
                 className="mt-8 flex items-center gap-2 px-5 py-3 border border-transparent text-base font-medium rounded-full text-text-DEFAULT bg-white hover:bg-light transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary md:py-4 md:text-md md:px-5 shadow-lg"
               >
                   Create an account

@@ -55,7 +55,7 @@ export default function Navbar() {
                 Company
               </Link>
               <Link
-                href="#get-started"
+                href={isPartnerPage ? "https://admin-b7ro.onrender.com/auth/signup" : "/download"}
                 className={`flex items-center gap-2 px-5 py-2 border border-transparent text-base font-medium rounded-full text-white bg-primary hover:bg-primary-dark transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary md:py-2.5 md:text-sm md:px-5 ${isPartnerPage ? 'px-6' : ''}`}
               >
                 {!isPartnerPage && <MobileIcon className="w-5 h-5 text-white" />}

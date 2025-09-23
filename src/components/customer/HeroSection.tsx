@@ -20,7 +20,7 @@ export default function HeroSection(): React.JSX.Element {
             </p>
             <div className="mt-10 w-full sm:w-1/2 flex flex-col sm:flex-row justify-center items-center gap-4">
               <Link
-                href="#get-started"
+                href="#"
                 className="flex items-center gap-2 px-5 py-3 border border-transparent text-base font-medium rounded-full text-white bg-primary hover:bg-primary-dark transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary md:py-4 md:text-lg md:px-5"
               >
                 <FaApple className="w-8 h-8" />

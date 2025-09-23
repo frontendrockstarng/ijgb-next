@@ -16,7 +16,7 @@ export default function PartnerHero(): React.JSX.Element {
         </p>
         <div className="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4 w-full">
         <Link
-                href="#get-started"
+                href="https://admin-b7ro.onrender.com/auth/signup"
                 className="flex items-center gap-2 px-5 py-3 border border-transparent text-base font-medium rounded-full text-white bg-primary hover:bg-primary-dark transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary md:py-4 md:text-md md:px-5"
               >
                   Create an account
